@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Main container */
+.section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f4f4f4, #e9e9ff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Main heading */
+.heading {
+  font-size: 32px;
+  font-weight: 700;
+  color: #555;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Controls row */
+.section-2 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Counter box */
+.input {
+  width: 260px;
+  height: 55px;
+  background-color: #dcdcff;
+  border-radius: 12px;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+/* Number display */
+.Paragraphs-amount {
+  font-size: 22px;
+  font-weight: 700;
+  color: #333;
+}
+
+/* Buttons container */
+.buttons {
+  display: none;
+  position: absolute;
+  right: 10px;
+  top: 60px;
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  gap: 8px;
+  flex-direction: column;
+}
+
+/* Show buttons on hover */
+.input:hover .buttons {
+  display: flex;
+}
+
+/* Up / Down buttons */
+.buttons button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #7b7bdc;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.buttons button:hover {
+  background-color: #5f5fc7;
+}
+
+/* Generate button */
+.generate {
+  padding: 14px 36px;
+  background-color: #7b7bdc;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.generate:hover {
+  background-color: #5f5fc7;
+  transform: translateY(-2px);
+}
+
+/* Output text */
+.output {
+  margin-top: 40px;
+  max-width: 800px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #444;
+  text-align: center;
+}
+
+/* Paragraphs inside output */
+.output .paragraph {
+  letter-spacing: 0.5px;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
